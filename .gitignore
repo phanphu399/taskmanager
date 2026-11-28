@@ -1,0 +1,35 @@
+# --- Frontend (Vite/React) ---
+node_modules/
+dist/
+.env
+.env.*
+*.log
+
+# --- Backend (Java/Maven) ---
+target/
+!.mvn/wrapper/maven-wrapper.jar
+/build/
+HELP.md
+
+# --- IDEs & Editors ---
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+document/
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
