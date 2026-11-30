@@ -3,6 +3,8 @@ package com.nhom3.task_manage.server.models.entity;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.springframework.security.core.GrantedAuthority;
@@ -13,6 +15,8 @@ import java.time.LocalDateTime;
 import java.util.Collection;
 import java.util.List;
 @NoArgsConstructor
+@AllArgsConstructor
+@Builder
 @Entity
 @Table(name = "users")
 @Data
@@ -60,6 +64,7 @@ public class User implements UserDetails {
     private List<Task> assignedTasks;
 
     @Enumerated(EnumType.STRING)
+    @Builder.Default
     private Role role = Role.USER;
 
     public enum Role { ADMIN, USER }

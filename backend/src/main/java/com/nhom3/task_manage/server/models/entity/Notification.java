@@ -44,6 +44,7 @@ public class Notification {
     private User user;
 
     @Column(name = "is_read", columnDefinition = "boolean default false")
+    @Builder.Default
     private boolean read = false;
 
 

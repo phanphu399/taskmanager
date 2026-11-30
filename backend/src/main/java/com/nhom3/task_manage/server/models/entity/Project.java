@@ -61,12 +61,14 @@ public class Project {
             fetch = FetchType.LAZY, orphanRemoval = true)
     @JsonIgnoreProperties("project")
     @ToString.Exclude
+    @Builder.Default
     private List<Task> tasks = new ArrayList<>();
 
     @OneToMany(mappedBy = "project", cascade = CascadeType.ALL,
             fetch = FetchType.EAGER, orphanRemoval = true)
     @JsonIgnoreProperties("project")
     @ToString.Exclude
+    @Builder.Default
     private List<ProjectMember> projectMembers = new ArrayList<>();
 
     public enum ProjectStatus  { ACTIVE, ON_HOLD, COMPLETED, CANCELED }
